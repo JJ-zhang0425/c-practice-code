@@ -1,0 +1,6 @@
+*.exe
+*.o
+*.obj
+__pycache__/
+tempCodeRunnerFile.py
+2.12.5
